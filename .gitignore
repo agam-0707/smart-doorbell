@@ -1,0 +1,118 @@
+# ============================================================
+# Secrets and environment-specific configuration
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+secrets.*
+credentials.*
+config.local.*
+*.secret
+
+# Wi-Fi and device-specific configuration
+wifi_config.*
+network_config.*
+device_config.local.*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Google and cloud credentials
+client_secret*.json
+service-account*.json
+google_credentials*.json
+token.json
+
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+build/
+dist/
+*.egg-info/
+
+# ============================================================
+# PlatformIO and ESP32
+# ============================================================
+
+.pio/
+.pioenvs/
+.piolibdeps/
+
+outdoor-firmware/.pio/
+
+# Local PlatformIO configuration containing secrets
+outdoor-firmware/include/secrets.h
+outdoor-firmware/include/wifi_credentials.h
+outdoor-firmware/src/secrets.h
+
+# ============================================================
+# VS Code
+# ============================================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# ============================================================
+# Operating-system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Logs and runtime files
+# ============================================================
+
+*.log
+logs/
+*.pid
+
+# ============================================================
+# Temporary and generated media
+# ============================================================
+
+tmp/
+temp/
+recordings/
+captures/
+
+*.raw
+*.pcm
+*.wav
+*.mp4
+*.avi
+*.mjpeg
+
+# Allow intentionally committed documentation media
+!docs/images/**
