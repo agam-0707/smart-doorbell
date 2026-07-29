@@ -22,3 +22,16 @@
 ## Next step
 
 Commit and push the initial repository structure, then begin Raspberry Pi and ESP32 development-environment setup.
+
+- Date: 2026-07-30
+
+## Work Completed
+
+-Installed Raspberry Pi OS Lite
+-SSH'd into Pi
+-Installed Git
+-Cloned smart-doorbell repo onto Pi
+
+### Next step
+
+Set up SSH-key authentication for smoother GitHub and Raspberry Pi access, then begin the Raspberry Pi local server foundation.
